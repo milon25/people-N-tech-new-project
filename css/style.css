@@ -1,0 +1,1124 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    margin-left: 150px;
+    margin-right: 150px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 31px;
+
+
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+
+}
+
+
+
+
+
+.navbar ul {
+    display: flex;
+    gap: 50px;
+
+
+}
+
+.navbar ul li {
+    list-style: none;
+
+
+}
+
+.navbar ul li a {
+
+    text-decoration: none;
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #191619;
+
+
+}
+
+.nav-bar {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.nav-bar ul {
+    display: flex;
+    gap: 50px;
+}
+
+
+.nav-bar ul li a {
+    text-decoration: none;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #191619;
+    font-size: 14px;
+
+
+}
+
+.nav-bar ul li {
+    list-style: none;
+}
+
+.logo img {
+    width: 92.65px;
+    height: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+button {
+    border: 1px solid #0CBBC7;
+    padding: 10px 50px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    font-size: 14px;
+
+
+
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #adc8ca;
+    color: white;
+}
+
+
+.banner-section {
+    background: url(../Images/Group\ 128.png) no-repeat;
+    background-size: cover;
+    width: 1440px;
+    height: 550px;
+    background-position: center;
+
+    margin: 28px auto;
+    text-align: center;
+
+
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-left: 331px;
+    padding-right: 330px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #191619;
+    font-size: 44px;
+
+
+}
+
+.bannerP {
+    padding: 20px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #878787;
+    font-size: 14px;
+    padding-left: 166px;
+    padding-right: 166px;
+    width: 447px;
+    height: 44px;
+    margin: auto;
+}
+
+.banner a {
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.banner a i {
+    vertical-align: middle;
+}
+
+.banner a:hover {
+    background-color: #2f6060;
+    cursor: pointer;
+}
+
+.banner-section img {
+    width: 964px;
+    height: 361px;
+
+    margin-top: 56px;
+}
+
+
+
+.customerSection {
+
+    text-align: center;
+    margin-top: 255px;
+
+}
+
+.customerSection .customerSpan {
+
+    font-size: 8px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    text-align: center;
+    padding: 18px 40px;
+    background-color: #EFFEFF;
+    border-radius: 60px;
+
+
+}
+
+.customerSection .customerSpan:hover {
+    cursor: pointer;
+    background-color: #55898d;
+    color: rgb(7, 238, 161);
+    transition: all 0.8s ease;
+}
+
+.mainSection .customerSection h3 {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-top: 11px;
+
+
+}
+
+.mainSection .customerSection h3 .trustSpan {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+
+}
+
+
+.mainSection .customerSection .imgSection {
+
+    display: flex;
+    justify-content: center;
+    gap: 50.93px;
+    margin-top: 46px;
+}
+
+
+.informationSection {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 47px;
+}
+
+
+.informationSection span {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+
+}
+
+.informationSection .item {
+
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.informationSection .item i {
+
+    color: #0CBBC7;
+    padding: 10px;
+
+}
+
+
+
+
+
+
+.promise {
+
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+
+
+.promise .allPromise .item .promiseSpan {
+    display: inline-block;
+    font-size: 8px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    text-align: center;
+    padding: 18px 40px;
+    background-color: #EFFEFF;
+    border-radius: 60px;
+    margin-bottom: 10px;
+}
+
+
+.promise .allPromise h3 {
+
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.promise .allPromise h3 span {
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+}
+
+
+.promise .allPromise {
+    display: flex;
+    align-items: center;
+}
+
+
+.promise .allPromise .item p {
+
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #878787;
+    font-size: 16px;
+    margin: 18px 0;
+
+
+}
+
+
+.promise .allPromise .item a {
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 40px;
+
+
+}
+
+.promise .allPromise .item a:hover {
+    cursor: pointer;
+}
+
+.promise .allPromise .item img {
+    width: 456px;
+    height: 480px;
+}
+
+
+.promise {
+    border-top: 2px solid hsl(0, 16%, 91%);
+    border-bottom: 2px solid hsl(0, 16%, 91%);
+    padding-top: 48px;
+    padding-bottom: 90px;
+}
+
+
+.awards {
+
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+    text-align: center;
+}
+
+
+.awards .item1 .awardsSpan {
+    display: inline-block;
+    font-size: 8px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    text-align: center;
+    padding: 18px 40px;
+    background-color: #EFFEFF;
+    border-radius: 60px;
+    margin-bottom: 10px;
+}
+
+
+.awards .item1 h3 {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+
+}
+
+.awards .item1 h3 span {
+
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+
+}
+
+
+.awards .item2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 61px;
+}
+
+
+.awards .item2 img {
+    width: 261px;
+    height: 259px;
+    border-radius: 4px;
+}
+
+.people {
+
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+
+
+}
+
+
+.people .built {
+
+    text-align: center;
+}
+
+.people .built .builtSpan {
+
+    display: inline-block;
+    font-size: 8px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    text-align: center;
+    padding: 18px 40px;
+    background-color: #EFFEFF;
+    border-radius: 60px;
+    margin-bottom: 10px;
+
+
+}
+
+.people .built h3 {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+
+}
+
+.people .built h3 span {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+}
+
+.people .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 144px;
+    margin-top: 50px;
+}
+
+.forBg .mainItem {
+    display: flex;
+    align-items: center;
+    width: 60%;
+    margin: auto;
+
+    justify-content: center;
+}
+
+.forBg .mainItem .item3 h4 {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    color: #000000;
+    margin-bottom: 20px;
+
+}
+
+.forBg .mainItem .item3 .advance {
+
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+
+
+}
+
+.forBg .mainItem .item3 .reveiw {
+
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+    margin-top: 10px;
+
+}
+
+.forBg .mainItem .item3 a {
+
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 30px;
+
+}
+
+
+
+
+.forBg {
+    width: 100%;
+    height: 411px;
+    background-color: #EDFEFF;
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+
+
+}
+
+
+.testimonial {
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.testimonial .ratingItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.testimonial .ratingItem .item6 .test {
+    display: inline-block;
+    font-size: 8px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    text-align: center;
+    padding: 18px 40px;
+    background-color: #EFFEFF;
+    border-radius: 60px;
+    margin-bottom: 10px;
+}
+
+.testimonial .ratingItem .item6 .rateP {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+
+
+}
+
+.testimonial .ratingItem .item6 .rateP .rateSpan {
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+}
+
+.testimonial .ratingItem .item6 a {
+
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 40px;
+
+}
+
+
+.solutionSection {
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.solutionSection .solution {
+    display: flex;
+    align-items: center;
+}
+
+.solutionSection .solution .item9 h5 {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+
+
+}
+
+.solutionSection .solution .item9 h5 .solutionSpan {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+
+}
+
+.solutionSection .solution .item9 P {
+
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+    margin-top: 15px;
+
+
+}
+
+
+.solutionSection .solution .item9 .twoButton .forAncor a {
+
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 33px;
+
+
+}
+
+.solutionSection .solution .item9 .twoButton {
+    display: flex;
+    gap: 10px;
+
+
+}
+
+.solutionSection .solution .item9 .twoButton .name a {
+
+    padding: 13px 19px;
+    background-color: #f1f6f7;
+    text-decoration: none;
+    color: #0CBBC7;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 33px;
+    border: 2px solid #0CBBC7;
+
+
+}
+
+
+
+
+.card {
+    width: 359px;
+    height: 533px;
+    padding: 20px;
+    margin: 24px;
+    background: #b32020;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+
+}
+
+
+.resourceSection {
+
+    width: 75%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+
+.resourceSection .resources {
+    text-align: center;
+}
+
+.resourceSection .resources .resourcesSpan {
+
+
+    display: inline-block;
+    font-size: 8px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #0CBBC7;
+    text-align: center;
+    padding: 18px 40px;
+    background-color: #EFFEFF;
+    border-radius: 60px;
+}
+
+
+.resourceSection .resources h3 {
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #000000;
+    margin-bottom: 10px;
+
+}
+
+.resourceSection .resources h3 span {
+
+
+    font-size: 28px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 470;
+    font-style: normal;
+    color: #000000;
+}
+
+
+.resourceSection .allResources {
+    display: flex;
+}
+
+.resourceSection .allResources .resources1 h6 {
+
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+    margin-top: 25px;
+    margin-bottom: 11px;
+
+}
+
+
+.resourceSection .allResources .resources1 .item14 p {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+    margin-bottom: 12px;
+
+
+}
+
+.resourceSection .allResources .resources1 .item15 p {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+
+
+}
+
+.resourceSection .allResources .resources1 a {
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 25px;
+
+}
+
+.resourceSection .allResources .resources2 h6 {
+
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+    margin-top: 25px;
+    margin-bottom: 11px;
+
+}
+
+.resourceSection .allResources .resources2 .item16 p {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+    margin-bottom: 12px;
+
+}
+
+.resourceSection .allResources .resources2 .item17 p {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+
+}
+
+
+.resourceSection .allResources .resources2 a {
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 25px;
+
+}
+
+.resourceSection .allResources .resources3 h6 {
+
+    font-size: 16px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #000000;
+    margin-top: 25px;
+    margin-bottom: 11px;
+
+}
+
+.resourceSection .allResources .resources3 .item18 p {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+    margin-bottom: 12px;
+
+}
+
+.resourceSection .allResources .resources3 .item19 p {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #676767;
+
+}
+
+
+.resourceSection .allResources .resources3 a {
+    padding: 14px 20px;
+    background-color: #0CBBC7;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-align: center;
+    align-items: center;
+    display: inline-block;
+    margin-top: 25px;
+
+}
+
+
+.resourceSection .allResources .resources1 {
+
+    width: 280px;
+    padding: 20px;
+    margin: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);/
+}
+
+.resourceSection .allResources .resources2 {
+
+    width: 280px;
+    padding: 20px;
+    margin: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);/
+}
+
+.resourceSection .allResources .resources3 {
+
+    width: 280px;
+    padding: 20px;
+    margin: 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);/
+}
+
+
+.mainSection .bg2 {
+    width: 100%;
+    height: 445px;
+    background-color: #EDFEFF;
+    margin-top: -297px;
+}
+
+
+.footerSection {
+    width: 100%;
+    height: 524px;
+    background-color: #232323;
+    opacity: 95%;
+    color: white;
+
+
+}
+
+
+.mainFooter {
+    display: flex;
+    width: 60%;
+    margin: auto;
+    justify-content: space-between;
+    padding-top: 50px;
+
+
+
+}
+
+.footerSection .mainFooter .mask .word {
+    margin-top: -65px;
+}
+
+
+
+
+.footerSection .mainFooter .firstUl li {
+
+    list-style: none;
+    padding: 5px 0;
+
+}
+
+
+.footerSection .mainFooter .firstUl li {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #7C7C7C;
+
+}
+
+.footerSection .mainFooter .firstUl {
+
+    font-size: 18px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #FFFFFF;
+
+
+}
+
+
+
+
+.footerSection .mainFooter .secondUl li {
+
+    list-style: none;
+    padding: 5px 0;
+
+}
+
+
+.footerSection .mainFooter .secondUl li {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #7C7C7C;
+
+}
+
+.footerSection .mainFooter .secondUl {
+
+    font-size: 18px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #FFFFFF;
+
+
+}
+
+
+
+.footerSection .mainFooter .thirdUl li {
+
+    list-style: none;
+    padding: 5px 0;
+
+}
+
+
+.footerSection .mainFooter .thirdUl li {
+
+    font-size: 14px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #7C7C7C;
+
+}
+
+.footerSection .mainFooter .thirdUl {
+
+    font-size: 18px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #FFFFFF;
+
+
+}
+
+
+
+.footerSection .BG {
+    border-bottom: 1px solid #FFFFFF;
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+
+}
+
+.footerSection .footerPart {
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.footerSection .footerPart .footerPart5 {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.footerSection .footerPart .footerPart5 .footerPart6 {
+    font-size: 12px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #9B9B9B;
+}
+
+.footerSection .footerPart .footerPart5 .footerPart7 {
+    display: flex;
+    gap: 94px;
+}
+
+.footerSection .footerPart .footerPart5 .footerPart7 .part3 ul {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+}
+
+.footerSection .footerPart .footerPart5 .footerPart7 .part2 img {
+    padding: 0 10px;
+}
+
+.footerSection .footerPart .footerPart5 .footerPart7 .part3 ul {
+    font-size: 12px;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #9B9B9B;
+}
